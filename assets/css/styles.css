@@ -656,6 +656,44 @@ h3 {
   margin-top: 1.5rem;
 }
 
+.sponsor-list {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.sponsor-list li {
+  min-width: 0;
+  text-align: center;
+}
+
+.sponsor-logo-link {
+  display: block;
+  margin: 0 auto;
+  max-width: 320px;
+}
+
+.sponsor-logo-link:focus-visible,
+.footer__logo-tile:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 4px;
+}
+
+.sponsor-logo {
+  height: 144px;
+  margin: 0 auto 1.25rem;
+  max-width: 320px;
+  object-fit: contain;
+  width: 100%;
+}
+
+.sponsor-list h2 {
+  font-size: 1.22rem;
+}
+
 .footer {
   background: #101820;
   color: #d9e4eb;
@@ -752,7 +790,7 @@ h3 {
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1040px) {
   .menu-toggle {
     display: inline-flex;
   }
@@ -793,7 +831,9 @@ h3 {
   .site-nav__list a {
     width: 100%;
   }
+}
 
+@media (max-width: 900px) {
   .intro-grid,
   .two-column,
   .pricing {
