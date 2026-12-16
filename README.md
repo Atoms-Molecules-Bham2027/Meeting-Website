@@ -28,3 +28,7 @@ This is a static conference website designed to deploy directly on GitHub Pages.
 - Programme session titles, speakers, and times
 
 The generated hero image is stored at `assets/images/conference-hero.png`.
+
+## Logo credit
+
+The [EPSRC logo](https://commons.wikimedia.org/wiki/File:UKRI_EPSR_Council-Logo_Horiz-RGB.png) is by UK Research and Innovation and is used unchanged under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
